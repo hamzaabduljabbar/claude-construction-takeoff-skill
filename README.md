@@ -2,7 +2,7 @@
 
 **Claude skill for construction quantity takeoffs from indexed drawing sets.**
 
-Built by [Hamza Jabbar](https://hamzajabbar.online) | AutoConst
+Built by [Hamza Jabbar](https://thehamzajabbar.com) | AutoConst
 
 ---
 
@@ -139,5 +139,5 @@ MIT
 
 ## Author
 
-**Hamza Jabbar** | [hamzajabbar.online](https://hamzajabbar.online)
+**Hamza Jabbar** | [thehamzajabbar.com](https://thehamzajabbar.com)
 Building AI automations for construction firms at AutoConst.
